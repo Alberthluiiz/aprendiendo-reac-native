@@ -1,16 +1,11 @@
-import { StyleSheet, Text, View } from "react-native";
-
-import { colors } from "@/constants/theme";
+import { ComingSoon } from '@/components/ComingSoon';
 
 export default function SearchScreen() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.text}>Buscar: lo construimos en el paso 3</Text>
-    </View>
+    <ComingSoon
+      title="Buscar"
+      icon="search"
+      message="Aquí podrás buscar canciones, artistas y álbumes. ¡Lo construimos en el paso 3!"
+    />
   );
 }
-
-const styles = StyleSheet.create({
-  container: { flex: 1, alignItems: "center", justifyContent: "center" },
-  text: { color: colors.textMuted, fontSize: 16 },
-});
